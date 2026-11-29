@@ -1,6 +1,7 @@
 # 의도
 # 목표와 완료 기준
-목표: compose 각 요소가 Azure에서 무엇이 되는지 매핑하고 (ACR, AKS, Azure Files RWX, PG Flexible Server, Workload Identity, Ingress), 관리자/사용자 분리를 kind에서 미리 해 봐요
+목표: compose 각 요소가 Azure에서 무엇이 되는지 매핑하고 (ACR, AKS, Azure Files RWX, PG Flexible Server, Workload Identity, Ingress),
+관리자/사용자 분리를 kind에서 미리 해 보는 것
 완료 기준: 매핑 표 1장과 두 경로가 다른 Pod로 가는 curl 결과
 # 단계
 실습: kind에 ingress-nginx를 올리고 /admin과 /를 서로 다른 Service로 라우팅, values-kind.yaml과 values-aks.yaml로 storageClass 차이를 나눠 보기

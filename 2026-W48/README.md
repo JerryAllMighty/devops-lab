@@ -1,12 +1,12 @@
 # 의도 
-worker uid를 다르게 해서 공유 볼륨 Permission denied 재현해 보기
+- 본격적인 프로젝트 투입에 앞서서 전반적으로 부족했던 부분, 앞으로 필요한 부분이라고 생각하는 부분을 작은 Task로 나누어서 채우는 것
 # 목표와 완료 기준
-목표: nginx + 가짜 api + 가짜 worker + PG를 compose로 띄우고, api↔worker 양방향 호출과 업로드 공유 볼륨(worker ro)을 재현해요
-완료 기준: api 업로드 → worker가 읽고 api 콜백까지 로그로 확인돼요
+- 목표: 실무에서 마주했던 문제와 향후 작업 예정인 task 설명 가능
+- 완료: 각 세부 단계 Task의 완료 기준 충족
 # 단계
+- A-compose
+- B-linux-perm
+- C-azure-prep
 # 장애 기록: 증상 → 가설 → 확인 근거 → 수정 → 재검증
-증상 → 가설 → 확인 근거 → 수정 → 재검증
 # 결과와 아직 모호한 것
 
-
-장애 내 보기: worker uid를 다르게 해서 공유 볼륨 Permission denied 재현해 보기
