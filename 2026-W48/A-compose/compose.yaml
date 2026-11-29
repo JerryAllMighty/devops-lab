@@ -6,6 +6,7 @@ services:                    # 띄울 컨테이너(서비스) 목록
       - uploads:/data/uploads        # 볼륨이름:컨테이너안경로 (기본은 rw)
   worker:
     image: alpine:3
+    user: "1001:1001"     # user: 컨테이너 프로세스를 이 uid:gid로 실행 (기본은 root=0)
     command: sleep infinity
     volumes:
       - uploads:/data/uploads:ro     # 같은 볼륨을 읽기 전용(:ro)으로
