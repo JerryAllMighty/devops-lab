@@ -1,0 +1,13 @@
+services:                    # 띄울 컨테이너(서비스) 목록
+  api:                       # 서비스 이름 = 다른 컨테이너가 DNS로 부를 이름
+    image: alpine:3          # 쓸 이미지:태그
+    command: sleep infinity  # 바로 꺼지지 않게 계속 대기만 시킴
+    volumes:
+      - uploads:/data/uploads        # 볼륨이름:컨테이너안경로 (기본은 rw)
+  worker:
+    image: alpine:3
+    command: sleep infinity
+    volumes:
+      - uploads:/data/uploads:ro     # 같은 볼륨을 읽기 전용(:ro)으로
+volumes:
+  uploads:                   # 이름 있는 볼륨 선언 (도커가 관리하는 저장 공간)
