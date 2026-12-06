@@ -12,9 +12,9 @@
 2.  보편적이고 잘 알려진 관습을 내가 팔로우업하고 있는가
 
 # 실습 환경
-- Multipass Ubuntu arm64
-- Kind v0.33.0
-- docker, kubectl v1.37.2, helm v4.3.2
+- W49~ : 미니PC(Ryzen 7 8745HS, RAM 16GB, SSD 512GB) + Proxmox VE 9.3, Ubuntu 24.04 VM + kubeadm
+- W48 : Multipass Ubuntu arm64, Kind v0.33.0, docker, kubectl v1.37.2, helm v4.3.2 (VM 삭제함)
 
 # 주차 목록
 - [W48 : 공유 볼륨 권한 재현 및 Azure 전환 예습] (./2026-W48/README.md)
+- [W49 : Proxmox 홈랩 이전과 Ubuntu cloud-init 템플릿] (./2026-W49/README.md)
